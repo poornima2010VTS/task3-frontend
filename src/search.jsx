@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
-import "./Search.css";
+import "./search.css";
 
 const API = "https://poornimatask3.pythonanywhere.com/api/search/";
 
